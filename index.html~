@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<html>
+<head>
+	<title>Welcum to Colorado H3</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<meta name="description" content="A drinking club with a running problem">
+	<meta name="robots" content="index, follow">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: #333;
+}
+
+.navbar a {
+    float: left;
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+.dropdown .dropbtn {
+    font-size: 16px;    
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: red;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+</style>
+</head>    
+    
+</head>
+
+<body style="background-color:white;">
+
+<div class="navbar">
+  <a href="#home">Home</a>
+  <a href="#news">News</a>
+  <!--
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="#">Link 1</a>
+      <a href="#">Link 2</a>
+      <a href="#">Link 3</a>
+    </div>
+  </div>
+  --> 
+<body style="background-color:black;">
+
+</div>
+<!-- Banner IMG -->
+<!-- Banner Menu -->	
+	<!--Kennels -->
+	<!--Google Calender -->
+<!-- Welcome to the comprensive directory for all the the Colorado Hash House Harries Kennels-->
+<!-- One the side -->
+	<!--Discord -->
+	<!-- Tips for Haring -->
+	<!-- Hash Songs -->
+	<!-- History of the Hash -->
+	<!-- Go to the Hash-->
+
+<!-- -->
+
+<h1> Colorado Hash Calendar: </h1>
+<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FDenver&bgcolor=%23ffffff&src=djk0dHFuZ3VrcXI1Y2RmZmc5cTdycnV2bDBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=MmRjMGJjMzM2aWp1MHNwZmZoc2UxNnByY2tAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=YWRkcmVzc2Jvb2sjY29udGFjdHNAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&src=Y3NwcmluZ3NoM0BnbWFpbC5jb20&src=ZGVudmVyaGFyZXJhaXNlckBnbWFpbC5jb20&src=ZGVudmVya2VubmVsQGdtYWlsLmNvbQ&src=ZmNoMy5taXNtYW5hZ2VtZW50QGdtYWlsLmNvbQ&src=aHVoYWhhcmVyYWlzZXJAZ21haWwuY29t&src=cGxhdHRlcml2ZXJkaXJ0eXJpdmVycGlyYXRlc2gzQGdtYWlsLmNvbQ&color=%233F51B5&color=%23E67C73&color=%238E24AA&color=%238E24AA&color=%233F51B5&color=%234285F4&color=%230B8043&color=%23D50000&color=%237CB342" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>        </div>
+<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FDenver&bgcolor=%23ffffff&mode=AGENDA&src=djk0dHFuZ3VrcXI1Y2RmZmc5cTdycnV2bDBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=MmRjMGJjMzM2aWp1MHNwZmZoc2UxNnByY2tAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=YWRkcmVzc2Jvb2sjY29udGFjdHNAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&src=Y3NwcmluZ3NoM0BnbWFpbC5jb20&src=ZGVudmVyaGFyZXJhaXNlckBnbWFpbC5jb20&src=ZGVudmVya2VubmVsQGdtYWlsLmNvbQ&src=ZmNoMy5taXNtYW5hZ2VtZW50QGdtYWlsLmNvbQ&src=aHVoYWhhcmVyYWlzZXJAZ21haWwuY29t&src=cGxhdHRlcml2ZXJkaXJ0eXJpdmVycGlyYXRlc2gzQGdtYWlsLmNvbQ&color=%233F51B5&color=%23E67C73&color=%238E24AA&color=%238E24AA&color=%233F51B5&color=%234285F4&color=%230B8043&color=%23D50000&color=%237CB342" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>        </div>
+
+<h1>My First Heading</h1>
+
+<p>My first paragraph.</p>
+
+</body>
+</html>
+<nav><section></section></nav>
